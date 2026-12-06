@@ -1186,8 +1186,6 @@ http://ott-7.sevstar.net/belarus24/index.m3u8
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Belgorod24.ru@SD" tvg-logo="https://i.imgur.com/EEirvyx.png" group-title="General",Belgorod 24 (1080p)
 https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
-#EXTINF:-1 tvg-id="BelsatTV.pl@SD" tvg-logo="https://i.imgur.com/qJyjSR6.png" group-title="General",Belsat TV
-http://78.62.9.23:55555/Belsat
 #EXTINF:-1 tvg-id="BigAsia.ru@SD" tvg-logo="https://i.imgur.com/vruuPKF.png" group-title="Undefined",Big Asia (720p)
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BigPlanet.ru@SD" tvg-logo="https://i.imgur.com/wyuqWTR.png" group-title="Undefined",Big Planet (576p)
@@ -1771,6 +1769,8 @@ http://176.118.197.101/Nostalgiya/index.m3u8
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 #EXTINF:-1 tvg-id="NovorossiyaTV.ru@SD" tvg-logo="https://i.imgur.com/ijmf0bV.png" group-title="News",Novorossiya TV (1080p) [Geo-blocked]
 http://31.131.139.253:9002/novoros/index.m3u8
+#EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-logo="https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg" group-title="Movies",Novosilky TV (720p)
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 tvg-id="NovyiChannel.ua@SD" tvg-logo="https://i.imgur.com/Dnfhdsm.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Entertainment",Novyi Channel (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/157/index.m3u8
@@ -3439,13 +3439,13 @@ https://stream8.cinerama.uz/1006/tracks-v1a1/playlist.m3u8
 https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FTV.uz" tvg-name="FTV" tvg-country="UZ" group-title="Узбекистан / music" tvg-logo="https://i.imgur.com/7lpISyN.jpg" tvg-language="uzb" nexus-score="99.9",FTV
 https://stream8.cinerama.uz/1018/playlist.m3u8
-#EXTINF:-1 tvg-id="FutbolTV.uz" tvg-name="Futbol TV" tvg-country="UZ" group-title="Узбекистан / sports" tvg-logo="https://i.ibb.co/h1gQSkbB/Futbol-TV.png" tvg-language="uzb" nexus-score="69.9",Futbol TV
+#EXTINF:-1 tvg-id="FutbolTV.uz" tvg-name="Futbol TV" tvg-country="UZ" group-title="Узбекистан / sports" tvg-logo="https://i.ibb.co/h1gQSkbB/Futbol-TV.png" tvg-language="uzb" nexus-score="85.2",Futbol TV
 http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kinoteatr.uz" tvg-name="Kinoteatr" tvg-country="UZ" group-title="Узбекистан / movies" tvg-logo="https://i.imgur.com/emH1BgC.png" tvg-language="uzb" nexus-score="100",Kinoteatr
 https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kinoteatr.uz" tvg-name="Kinoteatr" tvg-country="UZ" group-title="Узбекистан / movies" tvg-logo="https://i.imgur.com/emH1BgC.png" tvg-language="uzb" nexus-score="100",Kinoteatr
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
-#EXTINF:-1 tvg-id="Madaniyatvamarifat.uz" tvg-name="Madaniyat va ma'rifat" tvg-country="UZ" group-title="Узбекистан / general" tvg-logo="https://i.imgur.com/eeNLXCP.png" tvg-language="uzb" nexus-score="99.9",Madaniyat va ma'rifat
+#EXTINF:-1 tvg-id="Madaniyatvamarifat.uz" tvg-name="Madaniyat va ma'rifat" tvg-country="UZ" group-title="Узбекистан / general" tvg-logo="https://i.imgur.com/eeNLXCP.png" tvg-language="uzb" nexus-score="75.9",Madaniyat va ma'rifat
 https://stream8.cinerama.uz/1005/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="Mahalla.uz" tvg-name="Mahalla" tvg-country="UZ" group-title="Узбекистан / Узбекистан" tvg-logo="https://i.imgur.com/GtABiJI.png" tvg-language="uzb" nexus-score="100",Mahalla
 https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8
@@ -3463,6 +3463,8 @@ https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="Navo.uz" tvg-name="Navo" tvg-country="UZ" group-title="Узбекистан / general" tvg-logo="https://i.imgur.com/7dZ64y9.png" tvg-language="uzb" nexus-score="100",Navo
 https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="Navo.uz" tvg-name="Navo" tvg-country="UZ" group-title="Узбекистан / general" tvg-logo="https://i.imgur.com/7dZ64y9.png" tvg-language="uzb" nexus-score="100",Navo
+http://185.121.1.163:8083/Navo/index.m3u8
 #EXTINF:-1 tvg-id="NavoiyMTRK.uz" tvg-name="Navoiy MTRK" tvg-country="UZ" group-title="Узбекистан / general" tvg-logo="https://i.imgur.com/qa4VlYh.png" tvg-language="uzb" nexus-score="99.9",Navoiy MTRK
 https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NurafshonTV.uz" tvg-name="Nurafshon TV" tvg-country="UZ" group-title="Узбекистан / general" tvg-logo="https://i.imgur.com/MMdNyBU.jpeg" tvg-language="uzb" nexus-score="99.9",Nurafshon TV
@@ -3487,7 +3489,7 @@ https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="UzReportTV.uz" tvg-name="UzReport TV" tvg-country="UZ" group-title="Узбекистан / news" tvg-logo="https://i.imgur.com/Bch2RHc.jpg" tvg-language="uzb,rus,eng" nexus-score="100",UzReport TV
 https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="Yoshlar.uz" tvg-name="Yoshlar" tvg-country="UZ" group-title="Узбекистан / general" tvg-logo="https://i.imgur.com/s4xfUSx.png" tvg-language="uzb" nexus-score="79",Yoshlar
+#EXTINF:-1 tvg-id="Yoshlar.uz" tvg-name="Yoshlar" tvg-country="UZ" group-title="Узбекистан / general" tvg-logo="https://i.imgur.com/s4xfUSx.png" tvg-language="uzb" nexus-score="89.7",Yoshlar
 https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="ZorTV.uz" tvg-name="Zo'r TV" tvg-country="UZ" group-title="Узбекистан / entertainment" tvg-logo="https://i.imgur.com/NuzyhVM.png" tvg-language="uzb,rus" nexus-score="99.2",Zo'r TV
+#EXTINF:-1 tvg-id="ZorTV.uz" tvg-name="Zo'r TV" tvg-country="UZ" group-title="Узбекистан / entertainment" tvg-logo="https://i.imgur.com/NuzyhVM.png" tvg-language="uzb,rus" nexus-score="99.6",Zo'r TV
 https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
